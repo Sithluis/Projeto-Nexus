@@ -34,8 +34,7 @@
 }
 
 .container-img img:hover {
-    width: 320px;
-    transform: translate(-3px, -3px);
+   transform: scale(1.1);
 }
 
 .esq2 {
