@@ -1,0 +1,26 @@
+@import url(header.css);
+@import url(inicio.css);
+@import url(servicos.css);
+@import url(portfolio.css);
+@import url(contato.css);
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #0B0B0F;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+a { 
+    background-color: #7C3AED;
+    margin-right: 30px;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #FFFFFF;
+}

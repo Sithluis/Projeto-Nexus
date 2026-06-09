@@ -1,0 +1,81 @@
+#servicos {
+    background-color: #fff;
+    padding: 20px;
+}
+
+.serv {
+    display: flex;
+    margin-top: 30px;
+    margin-left: 40px;
+}
+
+.esq {
+    width: 600px;
+}
+
+.esq h3 {
+    color: #0B0B0F;
+    font-size: 2.0rem;
+    margin-top: 10px;
+    line-height: 40px;
+}
+
+.dir {
+    display: inline-block;
+    width: 700px;
+}
+
+.dir > p {
+    margin-top: 50px;
+    margin-left: 25%;
+    color: #65656b;
+}
+
+.container {
+    width: 100vw;
+    align-items: center;
+}
+
+.opcoes {
+    width: 270px;
+    height: 240px;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-left: 1%;
+    box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, 0.226);
+}
+
+.opcoes h4 {
+    color: #0B0B0F;
+    margin-left: 20px;
+}
+
+.opcoes p {
+    color: #65656b;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+
+.opcoes a {
+    background-color: #fff;
+    color: #7C3AED;
+    font-weight: 600;
+    display: block;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 0;
+    padding: 0;
+    border-radius: 0;
+    transition-duration: .3s;
+}
+
+.opcoes a:hover {
+    color: #7c3aed98;
+}
+
+.opcoes img {
+    width: 70px;
+    display: block;
+    margin-left: 10px;
+}

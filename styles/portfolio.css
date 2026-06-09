@@ -1,0 +1,89 @@
+#portfolio {
+    background-color: #f5f0fc;
+    padding: 20px;
+}
+
+.dire > p {
+    width: 200px;
+    margin-top: 50px;
+    margin-left: 220%;
+    color: #7C3AED;
+    font-weight: 600;
+    cursor: pointer;
+    transition-duration: .3s;
+}
+
+.dire > p:hover {
+    color: #7c3aed98;
+}
+
+.container-img {
+    width: 100vw;
+    align-items: center;
+}
+
+.container-img img {
+    width: 270px;
+    display: inline-block;
+    border-radius: 10px;
+    margin: 5px;
+    margin-left: 40px;
+    margin-top: 40px;
+    transition-duration: .3s;
+    cursor: pointer;
+}
+
+.container-img img:hover {
+    width: 320px;
+    transform: translate(-3px, -3px);
+}
+
+.esq2 {
+    width: 600px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.esq2 > h3 {
+    color: #0B0B0F;
+    font-size: 2.0rem;
+    margin-top: 10px;
+    line-height: 40px;
+}
+
+.opcoes2 {
+    width: 270px;
+    height: 240px;
+    padding: 10px;
+    display: inline-block;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 1%;
+}
+
+
+.num {
+    width: 270px;
+}
+
+.num h2 {
+    width: 50px;
+    color: #7C3AED;
+    font-size: 1.9rem;
+    margin: auto;
+    text-align: center;
+    border-radius: 50%;
+    border: 1px solid #7c3aed5b;
+}
+
+.info {
+    margin-top: 30px;
+}
+
+.info > h4 {
+    color: #0B0B0F;
+}
+
+.info > p {
+    color: #545458;
+}

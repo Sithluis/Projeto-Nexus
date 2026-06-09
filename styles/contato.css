@@ -1,0 +1,132 @@
+#contato {
+    background: linear-gradient(to top, #0B0B0F, #0B0B0F, #100222);
+    padding: 20px;
+    display: flex;
+}
+
+.container2 {
+    display: flex;
+    margin-left: 40px;
+}
+
+.container2 h2 {
+    font-size: 1.9rem;
+    line-height: 40px;
+}
+
+.email {
+    margin-left: 60px;
+}
+
+.nameemail > input {
+    background-color: #22222c;
+    width: 200px;
+    height: 20px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+#text,#phone {
+    background-color: #22222c;
+    width: 424px;
+    height: 20px;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn {
+    width: 425px;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.btn > button {
+    background: linear-gradient(to right, #935bf5, #7d3dec, #6c1ef1);
+    color: #fff;
+    width: 180px;
+    display: block;
+    border-radius: 6px;
+    padding: 8px;
+    border: none;
+    margin: auto;
+    box-shadow: 2px 2px 7px rgba(255, 255, 255, 0.014);
+    cursor: pointer;
+    transition-duration: .3s;
+}
+
+.btn > button:hover {
+    background: linear-gradient(to right, rgba(147, 91, 245, 0.63), rgba(125, 61, 236, 0.63), rgba(107, 30, 241, 0.63));
+    box-shadow: 2px 2px 7px rgba(255, 255, 255, 0.089);
+}
+
+.socialmedia {
+    width: 300px;
+    margin-left: 60px;
+    margin-top: 30px;
+}
+
+.socialmedia > img {
+    width: 160px;
+}
+
+.line {
+    width: 1px;
+    height: 200px;
+    background-color: rgba(128, 128, 128, 0.671);
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.redes {
+    display: flex;
+    width: 200px;
+    margin-top: 10px;
+}
+
+.redes img {
+    display: inline-block;
+    width: 50px;
+    border-radius: 50%;
+    margin: 5px;
+    cursor: pointer;
+    transition-duration: .3s;
+}
+
+.redes img:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 2px 2px 5px #ffffff18;
+}
+
+.line2 {
+    width: 92vw;
+    margin: auto;
+    height: 1px;
+    background-color: rgba(128, 128, 128, 0.671);
+}
+
+footer {
+    background-color: #0B0B0F;
+    display: flex;
+    padding: 6px;
+}
+
+.nex {
+    font-size: 13px;
+    margin-left: 45px;
+}
+
+.termos {
+    margin-left: 43%;
+}
+
+.termos  p {
+    display: inline-block;
+    font-size: 13px;
+    margin-left: 15px;
+}
